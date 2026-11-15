@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
 # Fill placeholders from CI, then open a PR to microsoft/winget-pkgs.
 PackageIdentifier: ClosedWHU.Luotopia
-PackageVersion: 1.2.1
+PackageVersion: 1.4.0
 Platform:
   - Windows.Desktop
 MinimumOSVersion: 10.0.17763.0
@@ -14,11 +14,11 @@ Scope: user
 InstallModes:
   - portable
 UpgradeBehavior: install
-ReleaseDate: 2026-11-07
+ReleaseDate: 2026-11-15
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/ClosedWHU/Luotopia/releases/download/v1.2.1+18/luotopia-1.2.1-18-windows-x64.zip
-    InstallerSha256: EA38F4D8278B942BD68726E565B45E7EB29730986A3F0BA3E10999DB76EDA3AF
+    InstallerUrl: https://github.com/ClosedWHU/Luotopia/releases/download/v1.4.0+20/luotopia-1.4.0-20-windows-x64.zip
+    InstallerSha256: 85CBE2D634C38EE05837274C6A786DA1D67D7228414FF6FB983D04E28CE1DC45
     InstallerSwitches:
       Custom: ""
 ManifestType: installer
