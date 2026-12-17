@@ -5,16 +5,16 @@
 
   outputs = { self, nixpkgs }:
     let
-      version = "1.4.0+20";
+      version = "1.7.0+23";
       supportedSystems = [ "x86_64-linux" "aarch64-linux" ];
       sources = {
         x86_64-linux = {
-          url = "https://github.com/ClosedWHU/Luotopia/releases/download/v1.4.0+20/luotopia-1.4.0-20-linux-x64.tar.gz";
-          sha256 = "sha256-+Ay1qxDKFg9w64jofUTh3d2V/8evFmf30eWe7q2P4LE=";
+          url = "https://github.com/ClosedWHU/Luotopia/releases/download/v1.7.0+23/luotopia-1.7.0-23-linux-x64.tar.gz";
+          sha256 = "sha256-qgm7Kp9dqi2dFwgjVtph3IBZJqQIa5RZKYnmgrb0ZAE=";
         };
         aarch64-linux = {
-          url = "https://github.com/ClosedWHU/Luotopia/releases/download/v1.4.0+20/luotopia-1.4.0-20-linux-arm64.tar.gz";
-          sha256 = "sha256-Rm3W/sHjOiDGHknWbr8Owz+1ytvQXg0Gccgaa0yR0bo=";
+          url = "https://github.com/ClosedWHU/Luotopia/releases/download/v1.7.0+23/luotopia-1.7.0-23-linux-arm64.tar.gz";
+          sha256 = "sha256-crlvbPUgQNs92q1rQvq95xx0dFWXydE9HnCgCFHo4Yw=";
         };
       };
       forAllSystems = f: nixpkgs.lib.genAttrs supportedSystems (system: f nixpkgs.legacyPackages.${system});
