@@ -1,17 +1,17 @@
 {
-  "version": "1.7.0+23",
+  "version": "1.8.1+25",
   "description": "Luotopia (珞家) — 武汉大学一站式数字校园客户端",
   "homepage": "https://www.whu.sb",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ClosedWHU/Luotopia/releases/download/v1.7.0+23/luotopia-1.7.0-23-windows-x64.zip",
-      "hash": "01ee52ba080196cd9586601923bd05222f337d15978f92814387b3b8b0e1bdcb",
+      "url": "https://github.com/ClosedWHU/Luotopia/releases/download/v1.8.1+25/luotopia-1.8.1-25-windows-x64.zip",
+      "hash": "97c4ad89fc180639ddc13189edd0be8cd18b2316f8a134c4938cc48939d42713",
       "extract_dir": "luotopia"
     },
     "arm64": {
-      "url": "https://github.com/ClosedWHU/Luotopia/releases/download/v1.7.0+23/luotopia-1.7.0-23-windows-arm64.zip",
-      "hash": "239d896e9e2b9621a68448bbe4b40e078bb02b6f4bc497d25759c24b0a33992a",
+      "url": "https://github.com/ClosedWHU/Luotopia/releases/download/v1.8.1+25/luotopia-1.8.1-25-windows-arm64.zip",
+      "hash": "d12df3fede1f14249bcfbaf349158b9b5548f9b1991a3b8e8db207ea9c22fe14",
       "extract_dir": "luotopia"
     }
   },
